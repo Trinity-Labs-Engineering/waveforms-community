@@ -1,0 +1,102 @@
+.artemis-spectrum {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: #010406;
+  contain: strict;
+  isolation: isolate;
+}
+
+.artemis-spectrum canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: translateZ(0);
+  will-change: contents;
+}
+
+.artemis-spectrum-readout,
+.artemis-spectrum-meta {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  color: rgba(231, 249, 255, 0.72);
+  font-family: system-ui, sans-serif;
+}
+
+.artemis-spectrum-readout {
+  top: 1.1rem;
+  right: 1.25rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  text-align: right;
+  text-shadow: 0 2px 12px #000;
+}
+
+.artemis-spectrum-channel-readouts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.artemis-spectrum-channel {
+  display: grid;
+  grid-template-columns: 1rem auto;
+  column-gap: 0.45rem;
+  align-items: baseline;
+}
+
+.artemis-spectrum-channel b {
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+}
+
+.artemis-spectrum-channel.is-left b {
+  color: #55c9ff;
+}
+
+.artemis-spectrum-channel.is-right b {
+  color: #ff5b64;
+}
+
+.artemis-spectrum-channel strong {
+  font-size: clamp(1.05rem, 2.35vw, 2rem);
+  line-height: 1;
+}
+
+.artemis-spectrum-channel small {
+  grid-column: 2;
+  margin-top: 0.1rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+}
+
+.artemis-spectrum-status {
+  border-radius: 999px;
+  padding: 0.25rem 0.45rem;
+  background: rgba(255, 91, 91, 0.14);
+  color: #ff8c8c;
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+}
+
+.artemis-spectrum-status.is-connected {
+  background: rgba(24, 240, 208, 0.12);
+  color: #18f0d0;
+  box-shadow: 0 0 16px rgba(24, 240, 208, 0.16);
+}
+
+.artemis-spectrum-meta {
+  bottom: 2.45rem;
+  right: 1rem;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  opacity: 0.48;
+}

@@ -1,0 +1,34 @@
+{
+  "name": "@artemis-os/waveforms",
+  "version": "1.0.0",
+  "license": "GPL-2.0-or-later",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compressor:build": "./compressor/build-native.sh",
+    "compressor:build:aarch64": "./compressor/build-aarch64.sh",
+    "compressor:native": "./compressor/run-native.sh",
+    "spectrum:build": "./spectrum/build-native.sh",
+    "spectrum:build:aarch64": "./spectrum/build-aarch64.sh",
+    "spectrum:native": "./spectrum/run-native.sh",
+    "spectrum:kiosk": "vite --config spectrum/kiosk/vite.config.ts",
+    "spectrum:kiosk:all": "./run-spectrum-kiosk.sh",
+    "spectrum:kiosk:build": "vite build --config spectrum/kiosk/vite.config.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "COPYING",
+    "src"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.4.3"
+  }
+}

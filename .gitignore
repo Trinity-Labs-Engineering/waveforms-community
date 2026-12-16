@@ -1,0 +1,31 @@
+# JavaScript dependencies and package-manager state are regenerated locally.
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+
+# Native builds are architecture-specific and must never be deployed from Git.
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+spectrum/build/
+spectrum/build-*/
+compressor/build/
+compressor/build-*/
+
+# Frontend build/test output.
+dist/
+spectrum/kiosk/dist/
+coverage/
+.vite/
+
+# Editor and OS metadata.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
